@@ -32,7 +32,11 @@ settingsCommand
     choice(["dark", "light", "system"]),
   )
   .option("--primary-timezone <tz>", "IANA timezone, e.g. America/Lima")
-  .option("--language <language>", "es or en", choice(["es", "en"]))
+  .option(
+    "--language <language>",
+    "es, en, de, fr, it or pt",
+    choice(["es", "en", "de", "fr", "it", "pt"]),
+  )
   .option("--ai-enabled", "Enable AI features")
   .option("--no-ai-enabled", "Disable AI features")
   .option("--ai-smart-features-enabled", "Enable AI smart features")
